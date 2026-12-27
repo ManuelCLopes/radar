@@ -271,7 +271,7 @@ describe("Scheduler Routes", () => {
         it("runs each report through the business-report endpoint", async () => {
             process.env.CRON_SECRET = "valid-secret";
             process.env.VERCEL = "1";
-            process.env.PUBLIC_APP_URL = "https://competitorwatcher.pt";
+            process.env.PUBLIC_APP_URL = "https://radar-ten-iota.vercel.app";
             const { runScheduledReports } = await import("../scheduler");
 
             const res = await request(app).get("/api/cron/trigger-reports").set("Authorization", "Bearer valid-secret");
@@ -287,7 +287,7 @@ describe("Scheduler Routes", () => {
             try {
                 const report = await runReport({ id: "b1" }, "pt", "u1");
 
-                expect(fetchMock).toHaveBeenCalledWith("https://competitorwatcher.pt/api/cron/business-report", expect.objectContaining({
+                expect(fetchMock).toHaveBeenCalledWith("https://radar-ten-iota.vercel.app/api/cron/business-report", expect.objectContaining({
                     method: "POST",
                     headers: expect.objectContaining({ Authorization: "Bearer valid-secret" }),
                     body: JSON.stringify({ businessId: "b1", language: "pt", userId: "u1" }),

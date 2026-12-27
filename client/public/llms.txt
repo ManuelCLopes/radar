@@ -7,15 +7,15 @@
 - Core use cases: competitor research, local market analysis, review intelligence, and tactical recommendations.
 
 ## Public pages
-- Homepage: https://competitorwatcher.pt/
-- Local competitor analysis: https://competitorwatcher.pt/local-competitor-analysis
-- Competitor tracker: https://competitorwatcher.pt/competitor-tracker
-- Sample competitor analysis report: https://competitorwatcher.pt/competitor-analysis-report
-- Portuguese homepage: https://competitorwatcher.pt/pt
-- Support: https://competitorwatcher.pt/support
-- Privacy policy: https://competitorwatcher.pt/privacy-policy
-- Cookie policy: https://competitorwatcher.pt/cookie-policy
-- Sitemap: https://competitorwatcher.pt/sitemap.xml
+- Homepage: https://radar-ten-iota.vercel.app/
+- Local competitor analysis: https://radar-ten-iota.vercel.app/local-competitor-analysis
+- Competitor tracker: https://radar-ten-iota.vercel.app/competitor-tracker
+- Sample competitor analysis report: https://radar-ten-iota.vercel.app/competitor-analysis-report
+- Portuguese homepage: https://radar-ten-iota.vercel.app/pt
+- Support: https://radar-ten-iota.vercel.app/support
+- Privacy policy: https://radar-ten-iota.vercel.app/privacy-policy
+- Cookie policy: https://radar-ten-iota.vercel.app/cookie-policy
+- Sitemap: https://radar-ten-iota.vercel.app/sitemap.xml
 
 ## Access notes
 - Main product workflows require authentication in /dashboard.

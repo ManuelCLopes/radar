@@ -454,7 +454,7 @@ export function generateWelcomeEmail(name: string, lang: string = "pt") {
           <p style="color: #4b5563; line-height: 1.6;">${t.message}</p>
           <p style="color: #4b5563; line-height: 1.6;">${t.action}</p>
           <div style="margin: 35px 0; text-align: center;">
-            <a href="https://competitorwatcher.pt/dashboard" style="background-color: #0a58ca; color: #ffffff; padding: 14px 28px; text-decoration: none; border-radius: 8px; font-weight: 600; display: inline-block;">${t.button}</a>
+            <a href="https://radar-ten-iota.vercel.app/dashboard" style="background-color: #0a58ca; color: #ffffff; padding: 14px 28px; text-decoration: none; border-radius: 8px; font-weight: 600; display: inline-block;">${t.button}</a>
           </div>
         </div>
         <div style="background-color: #f9fafb; padding: 20px 30px; text-align: center;">
@@ -551,7 +551,7 @@ export function generateReportEmail(report: Report, lang: string = "pt") {
       footer: "Todos os direitos reservados.",
       topCompetitors: "Principais Concorrentes",
       na: "S/D",
-      text: `O seu relatório para ${report.businessName} está pronto. Veja-o online em https://competitorwatcher.pt/dashboard`
+      text: `O seu relatório para ${report.businessName} está pronto. Veja-o online em https://radar-ten-iota.vercel.app/dashboard`
     },
     en: {
       subject: `Analysis Report: ${report.businessName}`,
@@ -564,7 +564,7 @@ export function generateReportEmail(report: Report, lang: string = "pt") {
       footer: "All rights reserved.",
       topCompetitors: "Top Competitors",
       na: "N/A",
-      text: `Your report for ${report.businessName} is ready. View it online at https://competitorwatcher.pt/dashboard`
+      text: `Your report for ${report.businessName} is ready. View it online at https://radar-ten-iota.vercel.app/dashboard`
     },
     es: {
       subject: `Informe de Análisis: ${report.businessName}`,
@@ -577,7 +577,7 @@ export function generateReportEmail(report: Report, lang: string = "pt") {
       footer: "Todos los derechos reservados.",
       topCompetitors: "Principales Competidores",
       na: "N/D",
-      text: `Su informe para ${report.businessName} está listo. Véalo en línea en https://competitorwatcher.pt/dashboard`
+      text: `Su informe para ${report.businessName} está listo. Véalo en línea en https://radar-ten-iota.vercel.app/dashboard`
     },
     fr: {
       subject: `Rapport d'Analyse : ${report.businessName}`,
@@ -590,7 +590,7 @@ export function generateReportEmail(report: Report, lang: string = "pt") {
       footer: "Tous droits réservés.",
       topCompetitors: "Principaux Concurrents",
       na: "N/D",
-      text: `Votre rapport pour ${report.businessName} est prêt. Consultez-le en ligne sur https://competitorwatcher.pt/dashboard`
+      text: `Votre rapport pour ${report.businessName} est prêt. Consultez-le en ligne sur https://radar-ten-iota.vercel.app/dashboard`
     },
     de: {
       subject: `Analysebericht: ${report.businessName}`,
@@ -603,7 +603,7 @@ export function generateReportEmail(report: Report, lang: string = "pt") {
       footer: "Alle Rechte vorbehalten.",
       topCompetitors: "Top Wettbewerber",
       na: "N/V",
-      text: `Ihr Bericht für ${report.businessName} ist bereit. Sehen Sie ihn online unter https://competitorwatcher.pt/dashboard an`
+      text: `Ihr Bericht für ${report.businessName} ist bereit. Sehen Sie ihn online unter https://radar-ten-iota.vercel.app/dashboard an`
     }
   };
 
@@ -635,7 +635,7 @@ export function generateReportEmail(report: Report, lang: string = "pt") {
         
         <!-- Header -->
         <div style="background-color: #2563eb; padding: 24px; text-align: center;">
-          <img src="https://competitorwatcher.pt/logo.png" alt="Competitor Watcher" style="height: 40px; width: auto;" />
+          <img src="https://radar-ten-iota.vercel.app/logo.png" alt="Competitor Watcher" style="height: 40px; width: auto;" />
         </div>
 
         <!-- Body -->
@@ -678,7 +678,7 @@ export function generateReportEmail(report: Report, lang: string = "pt") {
           </div>
 
           <div style="text-align: center; margin-top: 32px;">
-            <a href="https://competitorwatcher.pt/dashboard" style="background-color: #2563eb; color: #ffffff; padding: 12px 24px; text-decoration: none; border-radius: 6px; font-weight: 600;">${t.viewOnline}</a>
+            <a href="https://radar-ten-iota.vercel.app/dashboard" style="background-color: #2563eb; color: #ffffff; padding: 12px 24px; text-decoration: none; border-radius: 6px; font-weight: 600;">${t.viewOnline}</a>
           </div>
         </div>
 
@@ -797,7 +797,7 @@ export function generateWeeklyReportContent(user: User, reports: Report[]) {
           </div>
 
           <div style="text-align: right;">
-              <a href="https://competitorwatcher.pt/dashboard" style="color: #2563eb; text-decoration: none; font-weight: 600; font-size: 14px; display: inline-flex; align-items: center;">
+              <a href="https://radar-ten-iota.vercel.app/dashboard" style="color: #2563eb; text-decoration: none; font-weight: 600; font-size: 14px; display: inline-flex; align-items: center;">
                  ${t.viewFullReport} <span style="margin-left: 4px;">&rarr;</span>
               </a>
           </div>
@@ -823,7 +823,7 @@ export function generateWeeklyReportContent(user: User, reports: Report[]) {
           
           <!-- Primary Action -->
           <div style="text-align: center; margin-top: 40px; margin-bottom: 20px;">
-             <a href="https://competitorwatcher.pt/dashboard" style="background-color: #2563eb; color: #ffffff; padding: 16px 32px; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 16px; box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2); transition: background-color 0.2s;">
+             <a href="https://radar-ten-iota.vercel.app/dashboard" style="background-color: #2563eb; color: #ffffff; padding: 16px 32px; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 16px; box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2); transition: background-color 0.2s;">
                 ${t.dashboardButton}
              </a>
           </div>
