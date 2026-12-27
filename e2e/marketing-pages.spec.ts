@@ -4,8 +4,8 @@ test.describe('Public marketing pages', () => {
     test('English landing pages render with canonical and hreflang links', async ({ page }) => {
         await page.goto('/local-competitor-analysis');
         await expect(page.getByTestId('marketing-heading')).toHaveText(/Local Competitor Analysis/);
-        await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://competitorwatcher.pt/local-competitor-analysis');
-        await expect(page.locator('link[rel="alternate"][hreflang="pt"]')).toHaveAttribute('href', 'https://competitorwatcher.pt/pt/local-competitor-analysis');
+        await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://radar-ten-iota.vercel.app/local-competitor-analysis');
+        await expect(page.locator('link[rel="alternate"][hreflang="pt"]')).toHaveAttribute('href', 'https://radar-ten-iota.vercel.app/pt/local-competitor-analysis');
     });
 
     test('Portuguese pages render in Portuguese under /pt', async ({ page }) => {

@@ -9,7 +9,7 @@ import { recordSearch } from "../searchTracking.js";
 const formatCoordinateAddress = (latitude: number, longitude: number) =>
     `${latitude.toFixed(6)}, ${longitude.toFixed(6)}`;
 
-const reverseGeocodeUserAgent = "competitor-watcher/1.0 (+https://competitorwatcher.pt)";
+const reverseGeocodeUserAgent = "competitor-watcher/1.0 (+https://radar-ten-iota.vercel.app)";
 
 const normalizeAddressPart = (value: unknown): string | null => {
     if (typeof value !== "string") {

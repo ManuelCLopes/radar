@@ -22,7 +22,7 @@ describe("prerender", () => {
     const template = fs.readFileSync(path.join(rootDir, "client", "index.html"), "utf8");
     const output = buildPageHtml(template, {
       lang: "pt",
-      head: '<title>Página</title><link rel="canonical" href="https://competitorwatcher.pt/pt"/>',
+      head: '<title>Página</title><link rel="canonical" href="https://radar-ten-iota.vercel.app/pt"/>',
       html: "<h1>Olá</h1>",
     });
 
@@ -55,7 +55,7 @@ describe("prerender", () => {
   it("lists every prerendered route in the sitemap", () => {
     const sitemap = fs.readFileSync(path.join(rootDir, "client", "public", "sitemap.xml"), "utf8");
     for (const route of routes) {
-      const url = route === "/" ? "https://competitorwatcher.pt/" : `https://competitorwatcher.pt${route}`;
+      const url = route === "/" ? "https://radar-ten-iota.vercel.app/" : `https://radar-ten-iota.vercel.app${route}`;
       expect(sitemap, route).toContain(`<loc>${url}</loc>`);
     }
   });
